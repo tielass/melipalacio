@@ -107,7 +107,7 @@ export default function Navbar() {
         </NavLinks>
         <SocialIcons isScrolled={isScrolled}>
           <SocialIcon
-            href="https://www.linkedin.com/in/melisa-palacio/"
+            href="https://www.linkedin.com/in/melissa-palacio/"
             aria-label="LinkedIn"
             style={{
               filter: isScrolled ? "none" : "drop-shadow(0 1px 3px rgba(0, 0, 0, 0.5))",
@@ -170,7 +170,7 @@ export default function Navbar() {
               </NavLink>
             </MobileLinks>
             <MobileFooter>
-              <SocialIcon href="https://www.linkedin.com/in/melisa-palacio/" aria-label="LinkedIn">
+              <SocialIcon href="https://www.linkedin.com/in/melissa-palacio/" aria-label="LinkedIn">
                 <FaLinkedin size={22} />
               </SocialIcon>
               <SocialIcon href="https://www.instagram.com/meli_palacio/ " aria-label="Instagram">

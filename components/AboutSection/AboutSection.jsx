@@ -64,7 +64,7 @@ export default function AboutSection() {
           <AboutColumn>
             <AboutPortraitImage>
               <Image
-                src="/images/meli-photo-web.webp"
+                src="/images/meli-portrait.webp"
                 alt="Meli portrait"
                 fill
                 style={{ objectFit: "cover" }}
